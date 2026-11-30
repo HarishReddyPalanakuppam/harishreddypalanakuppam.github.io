@@ -1,8 +1,8 @@
 # harishreddypalanakuppam.github.io
 Senior Business Analyst portfolio · GxP and 21 CFR Part 11 · AI requirements · practice projects on fictional data.
-# Harish Reddy · Business Analyst Portfolio
+# Harish Reddy · Business Analyst/Product Owner Portfolio
 
-**Senior Business Analyst · Regulatory Information Management (RIM) · GxP & 21 CFR Part 11 · AI Product Requirements**
+**Senior Business Analyst and Product Owner · Regulatory Information Management (RIM) · GxP & 21 CFR Part 11 · AI Product Requirements**
 
 🌐 **Live portfolio:** harishreddypalanakuppam.github.io
 📄 **Resume:** [Download my resume (PDF)](Harish_Reddy_BA_Resume.pdf)
@@ -17,7 +17,7 @@ I have 6.5 years of experience, with 5+ years as a business analyst in pharma re
 
 My differentiator is the combination of **regulatory compliance** and **AI product experience**.
 
-I am looking for Business Analyst, Regulatory/RIM BA and Business Systems Analyst roles at life-sciences product companies, consultancies and pharma organisations in Hyderabad.
+I am looking for Product Owner/Business Analyst, Regulatory/RIM BA and Business Systems Analyst roles at life-sciences product companies, consultancies and pharma organisations in Hyderabad.
 
 ---
 
@@ -36,23 +36,20 @@ I am looking for Business Analyst, Regulatory/RIM BA and Business Systems Analys
 | 7 | AI Extraction Feature Spec | Human-in-the-loop, confidence thresholds, audit trail, change control | Requirements spec |
 | 8 | ERP to RIM to ERP Integration Requirement | Payload, mapping, error handling, security | REST, Postman |
 
-👉 See the full write-ups and diagrams on the [live portfolio](https://YOURUSERNAME.github.io).
+👉 See the full write-ups and diagrams on the [live portfolio](harishreddypalanakuppam.github.io).
 
 ---
 
 ## Skills at a glance
 
 - **Requirements and Agile:** user stories, acceptance criteria, INVEST, JIRA, Confluence, JQL
-- **Data and BI:** advanced Excel, SQL (joins, CTEs, window functions), Power BI, Tableau (working knowledge)
+- **Data and BI:** advanced Excel, SQL, Power BI, Tableau (working knowledge)
 - **Process and design:** BPMN 2.0, use cases, wireframes
-- **Testing and validation:** test cases, RTM, UAT, CSV/CSA, GAMP 5, ALCOA+
-- **Regulatory domain:** RIM, eCTD, UDI, GxP, 21 CFR Part 11, EU Annex 11
-- **Veeva Vault RIM:** conceptual knowledge from public documentation
-- **AI requirements:** LLM/RAG features, human-in-the-loop, golden-set evaluation
-- **APIs:** REST, JSON, Postman
-
-**Certification path (planned, not yet held):** CSPO → PL-300 → ECBA → CBAP
-
+- **Testing and validation:** Test Cases, RTM, UAT, CSV/CSA, GAMP 5, ALCOA+
+- **Regulatory domain:** RIM, Publishing, Dossiers, eCTD, UDI, GxP, 21 CFR Part 11, EU Annex 11
+- **Veeva Vault RIM:** Trained in Veeva Valult, RIM and Reports and additonal conceptual knowledge from public documentation
+- **AI requirements:** Human-in-the-loop
+- **APIs:** JSON, Postman
 ---
 
 ## Repository structure
@@ -70,7 +67,6 @@ Harish_Reddy_BA_Resume.pdf
 
 - Practice work uses fictional data only.
 - Diagrams are samples of the type of work I produce.
-- Veeva Vault knowledge is conceptual.
 
 ---
 
