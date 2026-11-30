@@ -28,13 +28,13 @@ I am looking for Business Analyst, Regulatory/RIM BA and Business Systems Analys
 | # | Project | What it shows | Tools |
 |---|---|---|---|
 | 1 | Section Subscription Management | Epic, Stories, Given/When/Then criteria, Definition of Ready and Done | JIRA, Confluence |
-| 2 | Legacy Registration Data Checks | Seven source-to-target validation checks and a defect log | PostgreSQL, Excel |
-| 3 | Regulatory Registration Dashboard | KPI definitions, star schema, DAX measures, reconciliation to SQL | Power BI |
+| 2 | Legacy Registration Data Checks | Seven source-to-target validation checks and a defect log | Excel |
+| 3 | Regulatory Registration Dashboard | KPI definitions, star schema|
 | 4 | Registration Renewal: As-Is and To-Be | BPMN swimlanes, use case specification | draw.io |
 | 5 | Test Cases and Traceability Matrix | Test design, RTM, defect writing | Excel, JIRA |
 | 6 | RIM Platform Concepts | Documents vs objects, lifecycles (conceptual) | Public documentation |
 | 7 | AI Extraction Feature Spec | Human-in-the-loop, confidence thresholds, audit trail, change control | Requirements spec |
-| 8 | RIM to ERP Integration Requirement | Payload, mapping, error handling, security | REST, Postman |
+| 8 | ERP to RIM to ERP Integration Requirement | Payload, mapping, error handling, security | REST, Postman |
 
 👉 See the full write-ups and diagrams on the [live portfolio](https://YOURUSERNAME.github.io).
 
